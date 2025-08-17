@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MWL® — Made Wild & Limitless</title>
+  <meta name="description" content="MWL® streetwear — born wild, made divine. Limited drops, essentials, lookbooks." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <!-- Tailwind via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ["Inter", "ui-sans-serif", "system-ui"] },
+          colors: {
+            brand: {
+              DEFAULT: '#0a0a0a',
+              soft: '#111111',
+              gray: '#1f1f1f',
+              accent: '#ededed'
+            }
+          },
+          boxShadow: {
+            soft: '0 10px 30px rgba(0,0,0,0.25)'
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    /* Smooth scroll */
+    html { scroll-behavior: smooth; }
+    /* Hide scrollbars on marquee */
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    /* Simple fade-in */
+    .fade-in { animation: fade .7s ease both; }
+    @keyframes fade { from { opacity: 0; transform: translateY(6px);} to { opacity: 1; transform: none; } }
+  </style>
+</head>
+<body class="bg-white text-brand font-sans">
+  <!-- Announcement / Marquee -->
+  <div class="bg-black text-white text-xs tracking-widest uppercase">
+    <div class="max-w-7xl mx-auto px-4 overflow-x-auto no-scrollbar">
+      <div class="flex gap-10 py-2 whitespace-nowrap">
+        <span>MWL® Drop 01: WILD DIVINE — Ships Worldwide</span>
+        <span>Free returns in ID — 14 days</span>
+        <span>God made you limitless — act like it</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="sticky top-0 z-40 bg-white/80 backdrop-blur border-b border-neutral-200">
+    <div class="max-w-7xl mx-auto px-4 flex items-center h-16 justify-between">
+      <button class="lg:hidden" id="mobileOpen" aria-label="Open Menu">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"/></svg>
+      </button>
+      <a href="#" class="text-2xl font-extrabold tracking-tight">MWL®</a>
+      <nav class="hidden lg:flex items-center gap-8 text-sm">
+        <a href="#shop" class="hover:opacity-60">Shop</a>
+        <a href="#lookbook" class="hover:opacity-60">Lookbook</a>
+        <a href="#about" class="hover:opacity-60">About</a>
+        <a href="#newsletter" class="hover:opacity-60">Newsletter</a>
+      </nav>
+      <div class="flex items-center gap-4">
+        <button id="cartBtn" class="relative" aria-label="Open Cart">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M2.25 3.75h2.386a1.5 1.5 0 0 1 1.463 1.195l.641 3.205M6.75 18.75h10.5m-10.5 0a1.5 1.5 0 1 1-3 0m13.5 0a1.5 1.5 0 1 1-3 0m-11.25-10.5h14.59a1 1 0 0 1 .981 1.196l-1.5 7.5a1 1 0 0 1-.981.804H7.5a1 1 0 0 1-.981-.804L4.5 6.75z"/></svg>
+          <span id="cartCount" class="absolute -top-2 -right-2 bg-black text-white text-[10px] px-1.5 py-0.5 rounded-full">0</span>
+        </button>
+      </div>
+    </div>
+    <!-- Mobile menu -->
+    <div id="mobileMenu" class="lg:hidden hidden border-t border-neutral-200">
+      <nav class="px-4 py-4 space-y-3">
+        <a href="#shop" class="block">Shop</a>
+        <a href="#lookbook" class="block">Lookbook</a>
+        <a href="#about" class="block">About</a>
+        <a href="#newsletter" class="block">Newsletter</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative">
+    <div class="max-w-7xl mx-auto px-4 py-16 lg:py-24 grid lg:grid-cols-2 gap-10 items-center">
+      <div class="space-y-6 fade-in">
+        <p class="uppercase tracking-widest text-xs text-neutral-500">Drop 01 — Wild Divine</p>
+        <h1 class="text-4xl lg:text-6xl font-extrabold leading-tight">Born wild. <span class="underline decoration-black">Made divine</span>.</h1>
+        <p class="text-neutral-700 max-w-xl">MWL is urban essentialism with a rebellious soul. Anti 9–5. Pro purpose. Built to move between streets, studios, and sunday service. Limited weekly capsules.</p>
+        <div class="flex gap-3">
+          <a href="#shop" class="inline-flex items-center justify-center px-6 py-3 text-sm font-medium rounded-full bg-black text-white hover:opacity-90">Shop New In</a>
+          <a href="#lookbook" class="inline-flex items-center justify-center px-6 py-3 text-sm font-medium rounded-full border border-black hover:bg-black hover:text-white">Lookbook</a>
+        </div>
+      </div>
+      <div class="aspect-[4/5] bg-[url('https://images.unsplash.com/photo-1559526324-593bc073d938?q=80&w=1600&auto=format&fit=crop')] bg-cover bg-center rounded-3xl shadow-soft"></div>
+    </div>
+  </section>
+
+  <!-- Shop / Products -->
+  <section id="shop" class="border-t border-neutral-200">
+    <div class="max-w-7xl mx-auto px-4 py-16">
+      <div class="flex items-end justify-between mb-8">
+        <h2 class="text-2xl lg:text-3xl font-bold">Essentials</h2>
+        <a href="#" class="text-sm underline underline-offset-4 hover:opacity-70">View all</a>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Product Card Template -->
+        <div class="group border border-neutral-200 rounded-2xl overflow-hidden hover:shadow-soft transition" data-product>
+          <div class="aspect-square bg-[url('https://images.unsplash.com/photo-1541099649105-f69ad21f3246?q=80&w=1600&auto=format&fit=crop')] bg-center bg-cover"></div>
+          <div class="p-4 flex items-center justify-between">
+            <div>
+              <p class="text-sm text-neutral-500">TEE</p>
+              <h3 class="font-semibold">MWL Tag Tee — Black</h3>
+            </div>
+            <div class="text-right">
+              <p class="font-semibold">$45</p>
+              <button class="mt-2 text-sm hover:opacity-70 underline add-to-cart" data-id="tag-tee" data-name="MWL Tag Tee — Black" data-price="45">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="group border border-neutral-200 rounded-2xl overflow-hidden hover:shadow-soft transition" data-product>
+          <div class="aspect-square bg-[url('https://images.unsplash.com/photo-1520975922284-9d58c1df9b9b?q=80&w=1600&auto=format&fit=crop')] bg-center bg-cover"></div>
+          <div class="p-4 flex items-center justify-between">
+            <div>
+              <p class="text-sm text-neutral-500">HOODIE</p>
+              <h3 class="font-semibold">Wild Divine Hoodie — Cream</h3>
+            </div>
+            <div class="text-right">
+              <p class="font-semibold">$88</p>
+              <button class="mt-2 text-sm hover:opacity-70 underline add-to-cart" data-id="divine-hoodie" data-name="Wild Divine Hoodie — Cream" data-price="88">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="group border border-neutral-200 rounded-2xl overflow-hidden hover:shadow-soft transition" data-product>
+          <div class="aspect-square bg-[url('https://images.unsplash.com/photo-1547414369-3a1d8d2bea8d?q=80&w=1600&auto=format&fit=crop')] bg-center bg-cover"></div>
+          <div class="p-4 flex items-center justify-between">
+            <div>
+              <p class="text-sm text-neutral-500">CAP</p>
+              <h3 class="font-semibold">Crown Tag Cap — Onyx</h3>
+            </div>
+            <div class="text-right">
+              <p class="font-semibold">$32</p>
+              <button class="mt-2 text-sm hover:opacity-70 underline add-to-cart" data-id="crown-cap" data-name="Crown Tag Cap — Onyx" data-price="32">Add</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lookbook -->
+  <section id="lookbook" class="border-t border-neutral-200">
+    <div class="max-w-7xl mx-auto px-4 py-16">
+      <div class="flex items-end justify-between mb-8">
+        <h2 class="text-2xl lg:text-3xl font-bold">Lookbook</h2>
+        <a href="#" class="text-sm underline underline-offset-4 hover:opacity-70">Open gallery</a>
+      </div>
+      <div class="grid grid-cols-2 md:grid-cols-3 gap-3">
+        <div class="aspect-[3/4] rounded-2xl bg-[url('https://images.unsplash.com/photo-1539533113208-f6df8cc8b543?q=80&w=1200&auto=format&fit=crop')] bg-cover bg-center"></div>
+        <div class="aspect-square rounded-2xl bg-[url('https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=1200&auto=format&fit=crop')] bg-cover bg-center"></div>
+        <div class="aspect-[4/3] rounded-2xl bg-[url('https://images.unsplash.com/photo-1460353581641-37baddab0fa2?q=80&w=1200&auto=format&fit=crop')] bg-cover bg-center"></div>
+        <div class="aspect-square rounded-2xl bg-[url('https://images.unsplash.com/photo-1516826957135-700dedea698c?q=80&w=1200&auto=format&fit=crop')] bg-cover bg-center"></div>
+        <div class="aspect-[3/4] rounded-2xl bg-[url('https://images.unsplash.com/photo-1490481651871-ab68de25d43d?q=80&w=1200&auto=format&fit=crop')] bg-cover bg-center"></div>
+        <div class="aspect-square rounded-2xl bg-[url('https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?q=80&w=1200&auto=format&fit=crop')] bg-cover bg-center"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="border-t border-neutral-200">
+    <div class="max-w-7xl mx-auto px-4 py-16 grid lg:grid-cols-2 gap-10 items-center">
+      <div class="space-y-6">
+        <h2 class="text-2xl lg:text-3xl font-bold">What MWL stands for</h2>
+        <p class="text-neutral-700 leading-relaxed">MWL = Made Wild & Limitless / Made With Light. We’re a Jakarta-born label building essential uniforms for purpose-driven outsiders. Clean silhouettes, bold symbols, no fluff. We design for those unmade by the system — creators, skaters, night-walkers, believers.</p>
+        <ul class="text-neutral-700 list-disc pl-5 space-y-2">
+          <li>Small-batch, limited drops</li>
+          <li>Heavyweight fabrics that age well</li>
+          <li>Global shipping. Fair pricing.</li>
+        </ul>
+      </div>
+      <div class="rounded-3xl overflow-hidden shadow-soft">
+        <img src="https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?q=80&w=1600&auto=format&fit=crop" alt="Studio" class="w-full h-full object-cover"/>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section id="newsletter" class="border-t border-neutral-200">
+    <div class="max-w-7xl mx-auto px-4 py-16">
+      <div class="rounded-3xl border border-neutral-200 p-10 lg:p-14 flex flex-col lg:flex-row items-center gap-8">
+        <div class="flex-1">
+          <h3 class="text-2xl font-bold mb-2">Be first to the drop</h3>
+          <p class="text-neutral-700">Sign up to get early access codes, sizing runs, and restock alerts.</p>
+        </div>
+        <form onsubmit="event.preventDefault(); alert('Thanks — you\'re on the list.');" class="flex w-full lg:w-auto gap-2">
+          <input required type="email" placeholder="you@domain.com" class="w-full lg:w-80 px-4 py-3 rounded-full border border-neutral-300 focus:outline-none focus:ring-2 focus:ring-black" />
+          <button class="px-6 py-3 rounded-full bg-black text-white hover:opacity-90">Notify Me</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-neutral-200">
+    <div class="max-w-7xl mx-auto px-4 py-12 grid md:grid-cols-4 gap-8">
+      <div class="md:col-span-2">
+        <span class="text-2xl font-extrabold">MWL®</span>
+        <p class="text-neutral-600 mt-3 max-w-md">You weren’t built for cages. Essentials for a purpose-driven life.</p>
+      </div>
+      <div>
+        <p class="font-semibold mb-3">Support</p>
+        <ul class="space-y-2 text-neutral-700 text-sm">
+          <li><a href="#" class="hover:opacity-70">Shipping</a></li>
+          <li><a href="#" class="hover:opacity-70">Returns</a></li>
+          <li><a href="#" class="hover:opacity-70">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="font-semibold mb-3">Social</p>
+        <ul class="space-y-2 text-neutral-700 text-sm">
+          <li><a href="#" class="hover:opacity-70">Instagram</a></li>
+          <li><a href="#" class="hover:opacity-70">TikTok</a></li>
+          <li><a href="#" class="hover:opacity-70">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-neutral-200 py-6 text-xs text-neutral-500 text-center">© <span id="year"></span> MWL Studio. All rights reserved.</div>
+  </footer>
+
+  <!-- Cart Drawer -->
+  <div id="cart" class="fixed inset-0 hidden">
+    <div class="absolute inset-0 bg-black/40" id="cartOverlay"></div>
+    <aside class="absolute right-0 top-0 h-full w-full sm:w-[420px] bg-white shadow-xl p-6 flex flex-col">
+      <div class="flex items-center justify-between">
+        <h3 class="text-lg font-semibold">Your Cart</h3>
+        <button id="cartClose" aria-label="Close Cart" class="p-2 hover:bg-neutral-100 rounded-full">✕</button>
+      </div>
+      <div id="cartItems" class="mt-6 flex-1 space-y-4 overflow-auto"></div>
+      <div class="border-t border-neutral-200 pt-4 mt-4">
+        <div class="flex items-center justify-between mb-4">
+          <span class="text-sm text-neutral-600">Subtotal</span>
+          <span id="cartSubtotal" class="font-semibold">$0</span>
+        </div>
+        <button class="w-full py-3 rounded-full bg-black text-white hover:opacity-90">Checkout</button>
+      </div>
+    </aside>
+  </div>
+
+  <script>
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Mobile menu
+    const mobileOpen = document.getElementById('mobileOpen');
+    const mobileMenu = document.getElementById('mobileMenu');
+    mobileOpen.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+
+    // Simple cart using localStorage
+    const cartBtn = document.getElementById('cartBtn');
+    const cart = document.getElementById('cart');
+    const cartClose = document.getElementById('cartClose');
+    const cartOverlay = document.getElementById('cartOverlay');
+    const cartItems = document.getElementById('cartItems');
+    const cartSubtotal = document.getElementById('cartSubtotal');
+    const cartCount = document.getElementById('cartCount');
+
+    function getCart(){ return JSON.parse(localStorage.getItem('mwl_cart')||'[]'); }
+    function setCart(items){ localStorage.setItem('mwl_cart', JSON.stringify(items)); renderCart(); }
+
+    function addToCart(item){
+      const items = getCart();
+      const existing = items.find(i => i.id === item.id);
+      if(existing){ existing.qty += 1; } else { items.push({...item, qty: 1}); }
+      setCart(items);
+    }
+
+    function removeFromCart(id){
+      const items = getCart().filter(i => i.id !== id);
+      setCart(items);
+    }
+
+    function renderCart(){
+      const items = getCart();
+      cartItems.innerHTML = items.length ? '' : '<p class="text-sm text-neutral-600">Your cart is empty.</p>';
+      let subtotal = 0;
+      items.forEach(i => {
+        subtotal += i.price * i.qty;
+        const row = document.createElement('div');
+        row.className = 'flex items-center justify-between gap-3';
+        row.innerHTML = `
+          <div>
+            <p class="text-sm font-medium">${i.name}</p>
+            <p class="text-xs text-neutral-600">Qty ${i.qty}</p>
+          </div>
+          <div class="text-right">
+            <p class="text-sm font-semibold">$${(i.price * i.qty).toFixed(2)}</p>
+            <button class="text-xs underline opacity-70 hover:opacity-100" data-remove="${i.id}">Remove</button>
+          </div>`;
+        cartItems.appendChild(row);
+      });
+      cartSubtotal.textContent = `$${subtotal.toFixed(2)}`;
+      const count = items.reduce((a,b)=>a+b.qty,0);
+      cartCount.textContent = count;
+    }
+
+    document.querySelectorAll('.add-to-cart').forEach(btn => {
+      btn.addEventListener('click', () => {
+        addToCart({ id: btn.dataset.id, name: btn.dataset.name, price: parseFloat(btn.dataset.price) });
+        cart.classList.remove('hidden');
+      })
+    })
+
+    cartItems.addEventListener('click', (e) => {
+      if(e.target.matches('[data-remove]')) {
+        removeFromCart(e.target.getAttribute('data-remove'));
+      }
+    });
+
+    cartBtn.addEventListener('click', ()=> cart.classList.remove('hidden'));
+    cartClose.addEventListener('click', ()=> cart.classList.add('hidden'));
+    cartOverlay.addEventListener('click', ()=> cart.classList.add('hidden'));
+
+    renderCart();
+  </script>
+</body>
+</html>
